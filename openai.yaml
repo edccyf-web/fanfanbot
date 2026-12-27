@@ -1,0 +1,4 @@
+interface:
+  display_name: "fanfan cover"
+  short_description: "对照 Pinterest 元素库与品牌 IP，设计公众号及 X 文章封面"
+  default_prompt: "用 $fanfan-cover 给这篇文章做公众号和 X 文章封面。"
